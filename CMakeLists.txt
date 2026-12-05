@@ -7,4 +7,5 @@ set(CMAKE_CXX_STANDARD_REQUIRED ON)
 add_executable(aoc2026
 #        day1.cpp
 #        day3.cpp
-        day4.cpp)
+#        day4.cpp
+        day5.cpp)
