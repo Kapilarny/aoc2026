@@ -11,6 +11,5 @@ add_executable(aoc2026
 #        day5.cpp
 #        day6.cpp
 #        day7.cpp
-#        day6_remake.cpp
-        day6.cpp
+        day8.cpp
 )
